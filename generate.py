@@ -2,6 +2,7 @@
 
 Usage:  python3 generate.py --10k
         python3 generate.py --100k    (default)
+        python3 generate.py --1M
 
 REPL commands:
   :q                quit
@@ -25,6 +26,7 @@ def main() -> None:
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--10k",  dest="size", action="store_const", const="10k")
     group.add_argument("--100k", dest="size", action="store_const", const="100k")
+    group.add_argument("--1M",   dest="size", action="store_const", const="1M")
     parser.set_defaults(size="100k")
     args = parser.parse_args()
 

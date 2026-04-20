@@ -29,8 +29,9 @@ class Config:
 
 
 CONFIGS: dict[str, Config] = {
-    "10k":  Config(name="10k",  block_size=32,  d_model=28, n_head=2, d_ff=56,  n_layer=1),
-    "100k": Config(name="100k", block_size=128, d_model=64, n_head=4, d_ff=256, n_layer=2),
+    "10k":  Config(name="10k",  block_size=32,  d_model=28,  n_head=2, d_ff=56,  n_layer=1),
+    "100k": Config(name="100k", block_size=128, d_model=64,  n_head=4, d_ff=256, n_layer=2),
+    "1M":   Config(name="1M",   block_size=256, d_model=128, n_head=4, d_ff=512, n_layer=5),
 }
 
 

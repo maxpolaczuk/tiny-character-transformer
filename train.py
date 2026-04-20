@@ -18,12 +18,13 @@ parser = argparse.ArgumentParser()
 group = parser.add_mutually_exclusive_group(required=True)
 group.add_argument("--10k",  dest="size", action="store_const", const="10k")
 group.add_argument("--100k", dest="size", action="store_const", const="100k")
+group.add_argument("--1M",   dest="size", action="store_const", const="1M")
 args = parser.parse_args()
 cfg = CONFIGS[args.size]
 
 # ---- Training hyperparameters (shared) --------------------------------------
 # LR is per-size: smaller model tolerates a higher LR cleanly.
-LR_BY_SIZE = {"10k": 3e-3, "100k": 1e-3}
+LR_BY_SIZE = {"10k": 3e-3, "100k": 1e-3, "1M": 5e-4}
 
 BATCH_SIZE = 64
 LR         = LR_BY_SIZE[cfg.name]

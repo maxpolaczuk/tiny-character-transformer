@@ -1,0 +1,69 @@
+config=1M  vocab=65  device=mps  params=1,032,769  block=256  d_model=128  n_layer=5  lr=0.0005
+step      1 | lr 2.50e-06 | train 82.9099 | val 82.7104 (119.326 bpc) |    6.1s  *
+step    500 | lr 5.00e-04 | train 2.7191 | val 2.7403 (3.953 bpc) |   49.5s  *
+step   1000 | lr 5.00e-04 | train 2.5418 | val 2.5541 (3.685 bpc) |   93.9s  *
+step   1500 | lr 5.00e-04 | train 2.4825 | val 2.4945 (3.599 bpc) |  137.9s  *
+step   2000 | lr 5.00e-04 | train 2.4175 | val 2.4427 (3.524 bpc) |  181.6s  *
+step   2500 | lr 4.99e-04 | train 2.2188 | val 2.2525 (3.250 bpc) |  225.3s  *
+step   3000 | lr 4.99e-04 | train 2.0043 | val 2.0849 (3.008 bpc) |  269.3s  *
+step   3500 | lr 4.99e-04 | train 1.8474 | val 1.9724 (2.846 bpc) |  313.4s  *
+step   4000 | lr 4.98e-04 | train 1.7298 | val 1.8819 (2.715 bpc) |  357.6s  *
+step   4500 | lr 4.98e-04 | train 1.6392 | val 1.8157 (2.619 bpc) |  401.7s  *
+step   5000 | lr 4.97e-04 | train 1.5748 | val 1.7765 (2.563 bpc) |  445.5s  *
+step   5500 | lr 4.97e-04 | train 1.5124 | val 1.7349 (2.503 bpc) |  490.2s  *
+step   6000 | lr 4.96e-04 | train 1.4570 | val 1.7163 (2.476 bpc) |  534.2s  *
+step   6500 | lr 4.96e-04 | train 1.4150 | val 1.6708 (2.411 bpc) |  577.9s  *
+step   7000 | lr 4.95e-04 | train 1.3779 | val 1.6541 (2.386 bpc) |  622.7s  *
+step   7500 | lr 4.94e-04 | train 1.3422 | val 1.6483 (2.378 bpc) |  667.3s  *
+step   8000 | lr 4.93e-04 | train 1.3171 | val 1.6455 (2.374 bpc) |  711.3s  *
+step   8500 | lr 4.92e-04 | train 1.2842 | val 1.6421 (2.369 bpc) |  755.7s  *
+step   9000 | lr 4.91e-04 | train 1.2584 | val 1.6383 (2.364 bpc) |  801.3s  *
+step   9500 | lr 4.90e-04 | train 1.2309 | val 1.6326 (2.355 bpc) |  845.8s  *
+step  10000 | lr 4.89e-04 | train 1.2072 | val 1.6569 (2.390 bpc) |  890.5s
+step  10500 | lr 4.88e-04 | train 1.1916 | val 1.6531 (2.385 bpc) |  934.4s
+step  11000 | lr 4.87e-04 | train 1.1626 | val 1.6648 (2.402 bpc) |  978.9s
+step  11500 | lr 4.86e-04 | train 1.1462 | val 1.7305 (2.497 bpc) | 1025.0s
+step  12000 | lr 4.85e-04 | train 1.1218 | val 1.7361 (2.505 bpc) | 1069.0s
+step  12500 | lr 4.83e-04 | train 1.0972 | val 1.7302 (2.496 bpc) | 1113.2s
+step  13000 | lr 4.82e-04 | train 1.0779 | val 1.7516 (2.527 bpc) | 1157.5s
+step  13500 | lr 4.81e-04 | train 1.0563 | val 1.7960 (2.591 bpc) | 1201.7s
+step  14000 | lr 4.79e-04 | train 1.0354 | val 1.8374 (2.651 bpc) | 1245.7s
+step  14500 | lr 4.78e-04 | train 1.0126 | val 1.8342 (2.646 bpc) | 1290.2s
+step  15000 | lr 4.76e-04 | train 0.9993 | val 1.9045 (2.748 bpc) | 1334.5s
+step  15500 | lr 4.74e-04 | train 0.9736 | val 1.9594 (2.827 bpc) | 1378.5s
+step  16000 | lr 4.73e-04 | train 0.9565 | val 1.9469 (2.809 bpc) | 1421.8s
+step  16500 | lr 4.71e-04 | train 0.9495 | val 1.9839 (2.862 bpc) | 1465.2s
+step  17000 | lr 4.69e-04 | train 0.9238 | val 2.0203 (2.915 bpc) | 1509.2s
+step  17500 | lr 4.67e-04 | train 0.9097 | val 2.0946 (3.022 bpc) | 1555.5s
+step  18000 | lr 4.66e-04 | train 0.8938 | val 2.1145 (3.051 bpc) | 1600.5s
+step  18500 | lr 4.64e-04 | train 0.8811 | val 2.1708 (3.132 bpc) | 1644.3s
+step  19000 | lr 4.62e-04 | train 0.8659 | val 2.1859 (3.154 bpc) | 1688.4s
+step  19500 | lr 4.60e-04 | train 0.8535 | val 2.2424 (3.235 bpc) | 1733.4s
+early stop: no val improvement for 20 evals
+
+best checkpoint step 9500 | val 1.6326 (2.355 bpc) → best_1M.pt
+
+----- sample -----
+
+Forswear seen, charity else us
+And why to yoke me ine. Hang you repent,
+Of the deverone, ireces and our of it.
+
+Shepherd:
+If you are welcome by the liehelded
+Bid away; for owes, yet let to look'd use to.
+To go think you should be again.
+
+First Gentleman:
+Let will never not for thee four tears subjer,
+Stand your honour maje much tongue?
+
+MENENIUS:
+man, or whose then you were like?
+
+BENVOLIO:
+Ay, good our man we shall the gatests dried;
+For mangled as my deed our king.
+
+BRUTUS:
+Feather, if I were 
