@@ -1,0 +1,160 @@
+vocab_size=65  device=mps  params=9,417
+step      1 | lr 1.50e-05 | train 19.8460 | val 19.7880 |    0.4s  *
+step    500 | lr 3.00e-03 | train 2.8920 | val 2.9090 |    3.2s  *
+step   1000 | lr 3.00e-03 | train 2.5434 | val 2.5535 |    5.8s  *
+step   1500 | lr 3.00e-03 | train 2.3823 | val 2.3989 |    8.3s  *
+step   2000 | lr 3.00e-03 | train 2.2712 | val 2.2897 |   10.9s  *
+step   2500 | lr 3.00e-03 | train 2.1958 | val 2.2258 |   13.4s  *
+step   3000 | lr 2.99e-03 | train 2.1444 | val 2.1904 |   15.9s  *
+step   3500 | lr 2.99e-03 | train 2.1043 | val 2.1604 |   18.4s  *
+step   4000 | lr 2.99e-03 | train 2.0682 | val 2.1300 |   20.9s  *
+step   4500 | lr 2.99e-03 | train 2.0418 | val 2.1095 |   23.5s  *
+step   5000 | lr 2.98e-03 | train 2.0148 | val 2.1038 |   26.0s  *
+step   5500 | lr 2.98e-03 | train 1.9956 | val 2.0875 |   28.5s  *
+step   6000 | lr 2.98e-03 | train 1.9877 | val 2.0936 |   31.0s
+step   6500 | lr 2.97e-03 | train 1.9713 | val 2.0684 |   33.6s  *
+step   7000 | lr 2.97e-03 | train 1.9627 | val 2.0828 |   36.1s
+step   7500 | lr 2.96e-03 | train 1.9593 | val 2.0596 |   38.6s  *
+step   8000 | lr 2.96e-03 | train 1.9401 | val 2.0612 |   41.1s
+step   8500 | lr 2.95e-03 | train 1.9358 | val 2.0468 |   43.7s  *
+step   9000 | lr 2.95e-03 | train 1.9236 | val 2.0500 |   46.2s
+step   9500 | lr 2.94e-03 | train 1.9212 | val 2.0490 |   48.7s
+step  10000 | lr 2.94e-03 | train 1.9134 | val 2.0387 |   51.2s  *
+step  10500 | lr 2.93e-03 | train 1.9150 | val 2.0378 |   53.8s  *
+step  11000 | lr 2.92e-03 | train 1.9100 | val 2.0390 |   56.3s
+step  11500 | lr 2.92e-03 | train 1.9053 | val 2.0446 |   58.8s
+step  12000 | lr 2.91e-03 | train 1.8952 | val 2.0285 |   61.3s  *
+step  12500 | lr 2.90e-03 | train 1.8961 | val 2.0313 |   63.8s
+step  13000 | lr 2.89e-03 | train 1.8953 | val 2.0278 |   66.3s  *
+step  13500 | lr 2.88e-03 | train 1.8936 | val 2.0362 |   68.9s
+step  14000 | lr 2.87e-03 | train 1.8849 | val 2.0267 |   71.4s  *
+step  14500 | lr 2.87e-03 | train 1.8904 | val 2.0221 |   73.9s  *
+step  15000 | lr 2.86e-03 | train 1.8821 | val 2.0155 |   76.4s  *
+step  15500 | lr 2.85e-03 | train 1.8860 | val 2.0182 |   78.9s
+step  16000 | lr 2.84e-03 | train 1.8821 | val 2.0160 |   81.4s
+step  16500 | lr 2.83e-03 | train 1.8808 | val 2.0072 |   84.1s  *
+step  17000 | lr 2.82e-03 | train 1.8712 | val 2.0110 |   86.6s
+step  17500 | lr 2.80e-03 | train 1.8677 | val 2.0080 |   89.2s
+step  18000 | lr 2.79e-03 | train 1.8580 | val 1.9871 |   91.8s  *
+step  18500 | lr 2.78e-03 | train 1.8661 | val 1.9991 |   94.4s
+step  19000 | lr 2.77e-03 | train 1.8702 | val 2.0054 |   96.9s
+step  19500 | lr 2.76e-03 | train 1.8634 | val 1.9933 |   99.5s
+step  20000 | lr 2.75e-03 | train 1.8543 | val 1.9985 |  102.3s
+step  20500 | lr 2.73e-03 | train 1.8617 | val 1.9995 |  105.1s
+step  21000 | lr 2.72e-03 | train 1.8549 | val 1.9972 |  107.8s
+step  21500 | lr 2.71e-03 | train 1.8593 | val 1.9843 |  110.5s  *
+step  22000 | lr 2.69e-03 | train 1.8509 | val 1.9923 |  113.2s
+step  22500 | lr 2.68e-03 | train 1.8533 | val 1.9958 |  115.8s
+step  23000 | lr 2.67e-03 | train 1.8432 | val 2.0078 |  118.4s
+step  23500 | lr 2.65e-03 | train 1.8507 | val 1.9836 |  121.0s  *
+step  24000 | lr 2.64e-03 | train 1.8537 | val 2.0001 |  123.7s
+step  24500 | lr 2.62e-03 | train 1.8516 | val 2.0001 |  126.3s
+step  25000 | lr 2.61e-03 | train 1.8434 | val 1.9909 |  128.9s
+step  25500 | lr 2.59e-03 | train 1.8548 | val 1.9868 |  131.6s
+step  26000 | lr 2.58e-03 | train 1.8477 | val 1.9996 |  134.3s
+step  26500 | lr 2.56e-03 | train 1.8387 | val 1.9991 |  137.0s
+step  27000 | lr 2.55e-03 | train 1.8518 | val 1.9833 |  139.6s  *
+step  27500 | lr 2.53e-03 | train 1.8416 | val 1.9870 |  142.3s
+step  28000 | lr 2.52e-03 | train 1.8397 | val 1.9899 |  145.0s
+step  28500 | lr 2.50e-03 | train 1.8407 | val 2.0062 |  147.8s
+step  29000 | lr 2.48e-03 | train 1.8444 | val 1.9941 |  150.5s
+step  29500 | lr 2.47e-03 | train 1.8427 | val 1.9953 |  153.2s
+step  30000 | lr 2.45e-03 | train 1.8471 | val 1.9835 |  155.8s
+step  30500 | lr 2.43e-03 | train 1.8388 | val 1.9941 |  158.5s
+step  31000 | lr 2.41e-03 | train 1.8434 | val 1.9806 |  161.2s  *
+step  31500 | lr 2.40e-03 | train 1.8392 | val 1.9833 |  163.9s
+step  32000 | lr 2.38e-03 | train 1.8521 | val 1.9938 |  166.6s
+step  32500 | lr 2.36e-03 | train 1.8403 | val 1.9946 |  169.3s
+step  33000 | lr 2.34e-03 | train 1.8416 | val 1.9851 |  171.9s
+step  33500 | lr 2.32e-03 | train 1.8372 | val 1.9822 |  175.0s
+step  34000 | lr 2.31e-03 | train 1.8300 | val 1.9839 |  177.9s
+step  34500 | lr 2.29e-03 | train 1.8332 | val 1.9813 |  180.7s
+step  35000 | lr 2.27e-03 | train 1.8302 | val 1.9717 |  183.5s  *
+step  35500 | lr 2.25e-03 | train 1.8337 | val 1.9916 |  186.1s
+step  36000 | lr 2.23e-03 | train 1.8273 | val 1.9833 |  188.7s
+step  36500 | lr 2.21e-03 | train 1.8302 | val 1.9704 |  191.3s  *
+step  37000 | lr 2.19e-03 | train 1.8348 | val 1.9866 |  193.9s
+step  37500 | lr 2.17e-03 | train 1.8322 | val 1.9867 |  196.6s
+step  38000 | lr 2.15e-03 | train 1.8257 | val 1.9944 |  199.2s
+step  38500 | lr 2.13e-03 | train 1.8310 | val 1.9748 |  201.8s
+step  39000 | lr 2.11e-03 | train 1.8314 | val 1.9844 |  204.5s
+step  39500 | lr 2.09e-03 | train 1.8322 | val 1.9681 |  207.1s  *
+step  40000 | lr 2.07e-03 | train 1.8342 | val 1.9696 |  209.8s
+step  40500 | lr 2.05e-03 | train 1.8231 | val 1.9762 |  212.4s
+step  41000 | lr 2.03e-03 | train 1.8231 | val 1.9712 |  215.1s
+step  41500 | lr 2.01e-03 | train 1.8331 | val 1.9772 |  217.7s
+step  42000 | lr 1.99e-03 | train 1.8304 | val 1.9881 |  220.4s
+step  42500 | lr 1.97e-03 | train 1.8304 | val 1.9758 |  223.1s
+step  43000 | lr 1.95e-03 | train 1.8265 | val 1.9765 |  225.7s
+step  43500 | lr 1.93e-03 | train 1.8238 | val 1.9751 |  228.3s
+step  44000 | lr 1.91e-03 | train 1.8249 | val 1.9716 |  231.0s
+step  44500 | lr 1.89e-03 | train 1.8191 | val 1.9639 |  233.6s  *
+step  45000 | lr 1.87e-03 | train 1.8176 | val 1.9648 |  236.3s
+step  45500 | lr 1.84e-03 | train 1.8220 | val 1.9785 |  239.0s
+step  46000 | lr 1.82e-03 | train 1.8159 | val 1.9668 |  241.7s
+step  46500 | lr 1.80e-03 | train 1.8194 | val 1.9644 |  244.4s
+step  47000 | lr 1.78e-03 | train 1.8206 | val 1.9712 |  247.0s
+step  47500 | lr 1.76e-03 | train 1.8138 | val 1.9647 |  249.7s
+step  48000 | lr 1.74e-03 | train 1.8141 | val 1.9563 |  252.3s  *
+step  48500 | lr 1.72e-03 | train 1.8171 | val 1.9724 |  254.9s
+step  49000 | lr 1.70e-03 | train 1.8132 | val 1.9729 |  257.5s
+step  49500 | lr 1.68e-03 | train 1.8203 | val 1.9652 |  260.2s
+step  50000 | lr 1.65e-03 | train 1.8140 | val 1.9742 |  262.9s
+step  50500 | lr 1.63e-03 | train 1.8172 | val 1.9625 |  265.5s
+step  51000 | lr 1.61e-03 | train 1.8190 | val 1.9690 |  268.1s
+step  51500 | lr 1.59e-03 | train 1.8152 | val 1.9604 |  270.7s
+step  52000 | lr 1.57e-03 | train 1.8140 | val 1.9769 |  273.4s
+step  52500 | lr 1.55e-03 | train 1.8115 | val 1.9762 |  276.0s
+step  53000 | lr 1.53e-03 | train 1.8132 | val 1.9722 |  278.6s
+step  53500 | lr 1.51e-03 | train 1.8114 | val 1.9659 |  281.3s
+step  54000 | lr 1.48e-03 | train 1.8163 | val 1.9682 |  284.0s
+step  54500 | lr 1.46e-03 | train 1.8137 | val 1.9677 |  286.6s
+step  55000 | lr 1.44e-03 | train 1.8085 | val 1.9650 |  289.5s
+step  55500 | lr 1.42e-03 | train 1.8133 | val 1.9655 |  292.3s
+step  56000 | lr 1.40e-03 | train 1.8141 | val 1.9553 |  295.0s  *
+step  56500 | lr 1.38e-03 | train 1.8154 | val 1.9641 |  297.9s
+step  57000 | lr 1.36e-03 | train 1.8051 | val 1.9538 |  300.9s  *
+step  57500 | lr 1.34e-03 | train 1.8041 | val 1.9651 |  303.6s
+step  58000 | lr 1.32e-03 | train 1.8065 | val 1.9729 |  306.5s
+step  58500 | lr 1.30e-03 | train 1.8092 | val 1.9626 |  309.5s
+step  59000 | lr 1.28e-03 | train 1.8065 | val 1.9711 |  312.6s
+step  59500 | lr 1.26e-03 | train 1.8070 | val 1.9672 |  315.6s
+step  60000 | lr 1.24e-03 | train 1.8119 | val 1.9697 |  318.7s
+step  60500 | lr 1.22e-03 | train 1.8068 | val 1.9572 |  321.6s
+step  61000 | lr 1.20e-03 | train 1.8088 | val 1.9562 |  324.5s
+step  61500 | lr 1.18e-03 | train 1.8048 | val 1.9670 |  327.2s
+step  62000 | lr 1.16e-03 | train 1.7959 | val 1.9604 |  329.9s
+step  62500 | lr 1.14e-03 | train 1.8007 | val 1.9577 |  332.6s
+step  63000 | lr 1.12e-03 | train 1.7977 | val 1.9677 |  335.3s
+step  63500 | lr 1.10e-03 | train 1.8045 | val 1.9553 |  338.1s
+step  64000 | lr 1.08e-03 | train 1.7970 | val 1.9576 |  340.7s
+step  64500 | lr 1.06e-03 | train 1.8086 | val 1.9610 |  343.4s
+step  65000 | lr 1.04e-03 | train 1.8046 | val 1.9551 |  346.0s
+step  65500 | lr 1.02e-03 | train 1.8015 | val 1.9580 |  348.6s
+step  66000 | lr 1.00e-03 | train 1.8084 | val 1.9647 |  351.2s
+step  66500 | lr 9.84e-04 | train 1.8000 | val 1.9548 |  353.8s
+step  67000 | lr 9.65e-04 | train 1.8048 | val 1.9681 |  356.4s
+early stop: no val improvement for 20 evals
+
+loaded best checkpoint from step 57000 (val 1.9538)
+
+----- sample -----
+
+Foastame seen he here Rell yunts
+in hy roughk, Citizen again
+thou he ellowr charnes?
+TeONE:
+They schous of in pery way an he oubs,
+Than inds bekelland-hich you not well.
+
+VNay bother; I trelint's shom of to gantlent;
+I loudd frit, and him.
+Ladd's of I giveret for he give you that,
+But could
+Theureisold art your hearck
+Clomen
+Is thou bey that peon. O, elrow of that,
+Nort
+He quing, my wast than iman: to pond rett dap than all that recean thoms lath she youred her chall:
+Bemine a him dide.
+In I sen
